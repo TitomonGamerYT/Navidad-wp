@@ -1,0 +1,22 @@
+.Imagen{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+.Titulo{
+    color: blue;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+body{
+    background-image: url(https://media.istockphoto.com/id/1735148152/es/foto/marco-navide%C3%B1o-hecho-de-adornos-y-bastones-de-caramelo-sobre-fondo-blanco.jpg?s=612x612&w=0&k=20&c=qVTjhwk37sN1HEvGc6K2BDj5FiuEFvVinqdz5j8-MrQ=);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+.music{
+    position: relative;
+    left: 15%;
+}
